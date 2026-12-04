@@ -1,0 +1,9 @@
+{
+  "id": "personal",
+  "titel": "Personal- und Wissens-SPOFs",
+  "ew": 0.55,
+  "aw": 0.68,
+  "ampel": "gelb",
+  "einschaetzung": "In vielen KMU hängt kritisches Wissen (Systeme, Kunden, Prozesse, Notfallabläufe) an einzelnen Personen. Krankheitswellen oder Kündigungen bleiben ein relevantes Kontinuitätsrisiko, auch wenn aktuell keine besondere Häufung zu beobachten ist.",
+  "relevanz": "Der Ausfall einer Schlüsselperson kann Prozesse länger unterbrechen als viele technische Störungen."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "liefer",
+  "titel": "Lieferketten und Komponenten aus unsicheren Drittländern",
+  "ew": 0.72,
+  "aw": 0.80,
+  "ampel": "orange",
+  "einschaetzung": "Abhängigkeiten von einzelnen Herstellern oder Regionen bleiben hoch, insbesondere bei Elektronik, Spezialteilen und bestimmten Software-Komponenten. Störungen wirken sich bei KMU oft schneller und härter aus als bei Großunternehmen, weil Puffer und Alternativen fehlen.",
+  "relevanz": "Längere Wiederbeschaffungszeiten oder Qualitätsprobleme können direkt die eigene Lieferfähigkeit und damit vertragliche Verpflichtungen gefährden."
+}

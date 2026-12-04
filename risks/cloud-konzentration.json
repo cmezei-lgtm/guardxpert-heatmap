@@ -1,0 +1,9 @@
+{
+  "id": "cloud",
+  "titel": "Cloud- und IT-Dienstleister-Konzentration",
+  "ew": 0.60,
+  "aw": 0.75,
+  "ampel": "gelb",
+  "einschaetzung": "Die Abhängigkeit von wenigen großen Cloud- und SaaS-Anbietern ist bei den meisten KMU strukturell. Aktuell gibt es keine akute flächendeckende Störung, aber die Konzentration bleibt ein dauerhaftes Risiko, das bei Ausfällen sofort geschäftskritisch wird.",
+  "relevanz": "Fehlende oder ungetestete Offline- bzw. Alternativprozesse führen bei Störungen schnell zu Betriebsunterbrechungen."
+}

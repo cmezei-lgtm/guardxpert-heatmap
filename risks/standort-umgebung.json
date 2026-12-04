@@ -1,0 +1,9 @@
+{
+  "id": "standort",
+  "titel": "Standort- und Umgebungsrisiken (Wetter / Infrastruktur)",
+  "ew": 0.30,
+  "aw": 0.45,
+  "ampel": "gruen",
+  "einschaetzung": "Aktuell keine überdurchschnittlich erhöhte Lage bei Starkregen, Hochwasser oder infrastrukturbedingten Einschränkungen, die flächendeckend für KMU relevant wäre. Regionale Unterschiede bleiben natürlich bestehen und sollten im Einzelfall geprüft werden.",
+  "relevanz": "Bei normaler Lage kein besonderer Handlungsdruck. Die grundsätzliche Prüfung der eigenen Standorte bleibt trotzdem sinnvoll."
+}
