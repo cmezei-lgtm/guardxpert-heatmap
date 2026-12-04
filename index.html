@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCM Risk-Heatmap | guardxpert</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 800px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; background: #fafafa; }
+    h1 { border-bottom: 2px solid #333; padding-bottom: 0.5rem; }
+    h2 { margin-top: 2rem; color: #222; }
+    .ampel { font-weight: bold; padding: 0.2rem 0.6rem; border-radius: 4px; display: inline-block; }
+    .gruen { background: #d4edda; color: #155724; }
+    .gelb { background: #fff3cd; color: #856404; }
+    .orange { background: #ffe5d0; color: #8a4b08; }
+    .rot { background: #f8d7da; color: #721c24; }
+    .entry { background: white; padding: 1.2rem; margin: 1rem 0; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 1.5rem; }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; font-size: 0.85rem; color: #666; }
+  </style>
+</head>
+<body>
+  <h1>BCM Risk-Heatmap für KMU</h1>
+  <p class="meta">Stand: Dezember 2026 · Bewertung aus BCM-Sicht für typische kleine und mittlere Unternehmen im DACH-Raum.<br>Keine vollständige Risikoliste, sondern die aktuell besonders relevanten Punkte.</p>
+
+  <div class="entry">
+    <h2>KI-Abhängigkeiten in Kernprozessen</h2>
+    <p><span class="ampel orange">Ampel: Orange</span></p>
+    <p>Viele KMU nutzen generative KI inzwischen in der Angebotserstellung, im Kundenservice oder bei der Dokumentenerstellung, ohne klare Fallback-Prozesse. Bei Störungen oder Qualitätsproblemen der Dienste entstehen direkte Auswirkungen auf Lieferfähigkeit und Nachweisbarkeit. Besonders kritisch ist die fehlende Dokumentation, welche Entscheidungen oder Inhalte tatsächlich von der KI beeinflusst wurden.</p>
+    <p><strong>Relevanz für KMU:</strong> Ausfall oder Qualitätsdrift kann Prozesse stoppen, die bisher als „nur unterstützend“ galten. Gleichzeitig steigt der Nachweisaufwand gegenüber Kunden und Aufsicht.</p>
+  </div>
+
+  <div class="entry">
+    <h2>Lieferketten und Komponenten aus unsicheren Drittländern</h2>
+    <p><span class="ampel orange">Ampel: Orange</span></p>
+    <p>Abhängigkeiten von einzelnen Herstellern oder Regionen bleiben hoch, insbesondere bei Elektronik, Spezialteilen und bestimmten Software-Komponenten. Störungen wirken sich bei KMU oft schneller und härter aus als bei Großunternehmen, weil Puffer und Alternativen fehlen.</p>
+    <p><strong>Relevanz für KMU:</strong> Längere Wiederbeschaffungszeiten oder Qualitätsprobleme können direkt die eigene Lieferfähigkeit und damit vertragliche Verpflichtungen gefährden.</p>
+  </div>
+
+  <div class="entry">
+    <h2>Cloud- und IT-Dienstleister-Konzentration</h2>
+    <p><span class="ampel gelb">Ampel: Gelb</span></p>
+    <p>Die Abhängigkeit von wenigen großen Cloud- und SaaS-Anbietern ist bei den meisten KMU strukturell. Aktuell gibt es keine akute flächendeckende Störung, aber die Konzentration bleibt ein dauerhaftes Risiko, das bei Ausfällen sofort geschäftskritisch wird.</p>
+    <p><strong>Relevanz für KMU:</strong> Fehlende oder ungetestete Offline- bzw. Alternativprozesse führen bei Störungen schnell zu Betriebsunterbrechungen.</p>
+  </div>
+
+  <div class="entry">
+    <h2>Personal- und Wissens-SPOFs</h2>
+    <p><span class="ampel gelb">Ampel: Gelb</span></p>
+    <p>In vielen KMU hängt kritisches Wissen (Systeme, Kunden, Prozesse, Notfallabläufe) an einzelnen Personen. Krankheitswellen oder Kündigungen bleiben ein relevantes Kontinuitätsrisiko, auch wenn aktuell keine besondere Häufung zu beobachten ist.</p>
+    <p><strong>Relevanz für KMU:</strong> Der Ausfall einer Schlüsselperson kann Prozesse länger unterbrechen als viele technische Störungen.</p>
+  </div>
+
+  <div class="entry">
+    <h2>Standort- und Umgebungsrisiken (Wetter / Infrastruktur)</h2>
+    <p><span class="ampel gruen">Ampel: Grün</span></p>
+    <p>Aktuell keine überdurchschnittlich erhöhte Lage bei Starkregen, Hochwasser oder infrastrukturbedingten Einschränkungen, die flächendeckend für KMU relevant wäre. Regionale Unterschiede bleiben natürlich bestehen und sollten im Einzelfall geprüft werden.</p>
+    <p><strong>Relevanz für KMU:</strong> Bei normaler Lage kein besonderer Handlungsdruck. Die grundsätzliche Prüfung der eigenen Standorte bleibt trotzdem sinnvoll.</p>
+  </div>
+
+  <footer>
+    <p>guardxpert · Reines BCM, keine Hype-Inhalte.<br>
+    Erweiterte Standort-Risikobeurteilungen und Vorlagen-Kits auf Anfrage.</p>
+  </footer>
+</body>
+</html>
