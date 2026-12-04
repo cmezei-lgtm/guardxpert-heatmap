@@ -7,3 +7,5 @@ Schlanke BCM Risk-Heatmap für KMU (DACH).
 - Inhalte werden als Markdown/HTML im Repo gepflegt.
 
 Monatliche Updates der Heatmap + gelegentliche Beiträge.
+
+<!-- build trigger -->
