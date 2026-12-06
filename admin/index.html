@@ -4,8 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Heatmap Editor</title>
-  <script src="https://unpkg.com/decap-cms@3.1.11/dist/decap-cms.js"></script>
 </head>
 <body>
+  <script src="https://unpkg.com/decap-cms@3.1.11/dist/decap-cms.js"></script>
+  <script>
+    // Explicit init in case automatic config detection fails
+    if (window.CMS) {
+      window.CMS.init({
+        config: {
+          load_config_file: true
+        }
+      });
+    }
+  </script>
 </body>
 </html>
