@@ -2,6 +2,7 @@ backend:
   name: github
   repo: cmezei-lgtm/guardxpert-heatmap
   branch: main
+  client_id: Ov23livQoz8PzDASeD5R
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
