@@ -4,28 +4,30 @@ Schlanke BCM Risk-Heatmap für KMU (DACH).
 
 - Hosting: Cloudflare Pages
 - Domain: heatmap.guardxpert.de
-- Inhalte: einzelne JSON-Dateien im Ordner `risks/`
+- Inhalte: JSON-Dateien im Ordner `risks/`
+- Editor: Decap CMS unter `/admin`
 
-## Neues Risiko hinzufügen
+## Editor nutzen
 
-1. Neue Datei im Ordner `risks/` anlegen, z. B. `neues-risiko.json`:
-```json
-{
-  "id": "eindeutige-id",
-  "titel": "Titel des Risikos",
-  "ew": 0.65,
-  "aw": 0.70,
-  "ampel": "gelb",
-  "einschaetzung": "Deine Einschätzung hier...",
-  "relevanz": "Warum das für KMU relevant ist..."
-}
-```
-- `ew`: Eintrittswahrscheinlichkeit 0.0–1.0 (höher = weiter rechts)
-- `aw`: Auswirkung 0.0–1.0 (höher = weiter oben)
-- `ampel`: `gruen`, `gelb`, `orange` oder `rot`
+1. Gehe zu https://heatmap.guardxpert.de/admin
+2. Beim ersten Mal mit GitHub autorisieren (OAuth App muss einmalig eingerichtet sein – siehe unten).
+3. Risiken direkt im Formular bearbeiten oder neue anlegen.
+4. Speichern → Commit ins Repo → Cloudflare baut die Seite neu.
 
-2. Dateinamen in `risks/manifest.json` ergänzen.
+### Einmalige OAuth-Einrichtung (nur beim ersten Mal)
 
-3. Committen – die Matrix und die Liste bauen sich automatisch neu auf.
+Decap CMS braucht eine GitHub OAuth App:
 
-Einschätzungen und Koordinaten (ew/aw) vergibt ihr, die Textdateien können von Tobi oder anderen vorbereitet werden.
+1. GitHub → Settings → Developer settings → OAuth Apps → New OAuth App
+2. Homepage URL: `https://heatmap.guardxpert.de`
+3. Authorization callback URL: `https://heatmap.guardxpert.de/admin/`
+4. Client ID in die `admin/config.yml` unter `backend` eintragen (oder über Umgebungsvariable).
+
+Alternativ kann man den offenen Community-Proxy nutzen, ist aber weniger privat.
+
+## Neues Risiko
+
+- Im Editor anlegen **oder**
+- JSON-Datei in `risks/` + Eintrag in `manifest.json`.
+
+EW/AW steuern die Position in der Matrix.

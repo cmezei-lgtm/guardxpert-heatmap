@@ -1,0 +1,39 @@
+backend:
+  name: github
+  repo: cmezei-lgtm/guardxpert-heatmap
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "risks"
+    label: "Risiken"
+    label_singular: "Risiko"
+    folder: "risks"
+    create: true
+    slug: "{{slug}}"
+    extension: json
+    format: json
+    identifier_field: titel
+    fields:
+      - { label: "ID (intern, eindeutig)", name: "id", widget: "string", hint: "Kurz, ohne Leerzeichen, z.B. ki-abhaengigkeiten" }
+      - { label: "Titel", name: "titel", widget: "string" }
+      - { label: "Eintrittswahrscheinlichkeit (EW)", name: "ew", widget: "number", value_type: "float", min: 0, max: 1, step: 0.01, hint: "0 = niedrig, 1 = hoch (weiter rechts in der Matrix)" }
+      - { label: "Auswirkung (AW)", name: "aw", widget: "number", value_type: "float", min: 0, max: 1, step: 0.01, hint: "0 = niedrig, 1 = hoch (weiter oben in der Matrix)" }
+      - label: "Ampel"
+        name: "ampel"
+        widget: "select"
+        options: ["gruen", "gelb", "orange", "rot"]
+        default: "gelb"
+      - { label: "Einschätzung", name: "einschaetzung", widget: "text" }
+      - { label: "Relevanz für KMU", name: "relevanz", widget: "text" }
+
+  - name: "manifest"
+    label: "Manifest (Dateiliste)"
+    files:
+      - label: "manifest.json"
+        name: "manifest"
+        file: "risks/manifest.json"
+        fields:
+          - { label: "Dateiliste", name: "files", widget: "list", hint: "Namen der JSON-Dateien, die angezeigt werden sollen" }
