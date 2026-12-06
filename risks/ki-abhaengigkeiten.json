@@ -3,7 +3,7 @@
   "titel": "KI-Abhängigkeiten in Kernprozessen",
   "ew": 0.78,
   "aw": 0.85,
-  "ampel": "orange",
+  "ampel": "gruen",
   "einschaetzung": "Viele KMU nutzen generative KI inzwischen in der Angebotserstellung, im Kundenservice oder bei der Dokumentenerstellung, ohne klare Fallback-Prozesse. Bei Störungen oder Qualitätsproblemen der Dienste entstehen direkte Auswirkungen auf Lieferfähigkeit und Nachweisbarkeit. Besonders kritisch ist die fehlende Dokumentation, welche Entscheidungen oder Inhalte tatsächlich von der KI beeinflusst wurden.",
   "relevanz": "Ausfall oder Qualitätsdrift kann Prozesse stoppen, die bisher als „nur unterstützend“ galten. Gleichzeitig steigt der Nachweisaufwand gegenüber Kunden und Aufsicht."
 }
