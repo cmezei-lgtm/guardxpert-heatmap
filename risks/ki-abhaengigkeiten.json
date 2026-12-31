@@ -1,23 +1,9 @@
 {
   "id": "ki",
-  "titel": "Wenn Abläufe an KI-Diensten hängen",
-  "ew": 0.5,
-  "aw": 0.6,
-  "ampel": "gelb",
-  "einschaetzung": "KI hält schnell Einzug in den Arbeitsalltag. Laut Statistischem Bundesamt nutzte sie 2026 ein Drittel der kleinen und knapp die Hälfte der mittleren Unternehmen in Deutschland. Am häufigsten kommt sie nach Zahlen des Digitalverbands Bitkom im Kundenkontakt zum Einsatz.\n\nDie Vorsorge hält damit nicht Schritt. In einer Umfrage des IT-Anbieters HPE unter größeren Unternehmen trauten sich 93 Prozent zu, Fehlverhalten von KI zu erkennen und zu bewältigen. Feste Abläufe dafür hatten nur 38 Prozent. Noch lässt nur etwa jedes fünfte dieser Unternehmen KI selbstständig handeln. Je mehr Aufgaben sie übernimmt, desto wichtiger wird diese Lücke.",
-  "relevanz": "Schreib auf, wo bei dir KI mitarbeitet und wer die Aufgabe übernimmt, wenn der Dienst ausfällt oder Unsinn liefert. Was an Kunden geht, sollte vorher ein Mensch gesehen haben.",
-  "quellen": [
-    {
-      "titel": "Statistisches Bundesamt: KI-Nutzung in Unternehmen (24.11.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
-    },
-    {
-      "titel": "Bitkom Research: KI in der deutschen Wirtschaft 2026",
-      "url": "https://bitkom-research.de/studien/ki-der-deutschen-wirtschaft-status-quo-und-ausblick-2026"
-    },
-    {
-      "titel": "Help Net Security: Umfrage zu Notfallplänen für KI (31.12.2026)",
-      "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/"
-    }
-  ]
+  "titel": "KI-Abhängigkeiten in Kernprozessen",
+  "ew": 0.78,
+  "aw": 0.85,
+  "ampel": "rot",
+  "einschaetzung": "Viele KMU nutzen generative KI inzwischen in der Angebotserstellung, im Kundenservice oder bei der Dokumentenerstellung, ohne klare Fallback-Prozesse. Bei Störungen oder Qualitätsproblemen der Dienste entstehen direkte Auswirkungen auf Lieferfähigkeit und Nachweisbarkeit. Besonders kritisch ist die fehlende Dokumentation, welche Entscheidungen oder Inhalte tatsächlich von der KI beeinflusst wurden.",
+  "relevanz": "Ausfall oder Qualitätsdrift kann Prozesse stoppen, die bisher als „nur unterstützend“ galten. Gleichzeitig steigt der Nachweisaufwand gegenüber Kunden und Aufsicht."
 }

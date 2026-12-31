@@ -1,23 +1,9 @@
 {
   "id": "cloud",
-  "titel": "Abhängigkeit von wenigen Cloud-Anbietern",
-  "ew": 0.65,
+  "titel": "Cloud- und IT-Dienstleister-Konzentration",
+  "ew": 0.60,
   "aw": 0.75,
-  "ampel": "orange",
-  "einschaetzung": "86 Prozent der Unternehmen in Deutschland nutzen laut Digitalverband Bitkom Cloud-Dienste, und 85 Prozent der Befragten halten Deutschland für zu abhängig von Anbietern aus den USA. Wie sich das im Alltag anfühlt, zeigte der 12. und 13. November: Bei Microsoft 365 kamen viele Nutzer stundenlang nicht an ihre E-Mails. Gestört waren auch Teams, SharePoint und Copilot, also gleich mehrere Dienste, auf die man sonst vielleicht ausgewichen wäre.\n\nEin Angriff steckte nach Angaben von Microsoft nicht dahinter. Für einen Stillstand reicht auch ein technischer Fehler beim Anbieter.",
-  "relevanz": "Leg fest, wie ihr euch erreicht und an die wichtigsten Unterlagen kommt, wenn E-Mail und Dateiablage gleichzeitig weg sind. Die Telefonliste dafür gehört auf Papier oder aufs Handy, nicht in dieselbe Cloud.",
-  "quellen": [
-    {
-      "titel": "Bitkom Research: Cloud Report 2026",
-      "url": "https://bitkom-research.de/studien/cloud-report-2026-status-quo-und-trends-wirtschaft-und-politik"
-    },
-    {
-      "titel": "heise: Ausfall bei Microsoft 365 (13.11.2026)",
-      "url": "https://www.heise.de/news/Microsoft-Cloud-Ausfall-E-Mails-weiterhin-nicht-zugreifbar-11524008.html"
-    },
-    {
-      "titel": "ComputerBase: Großstörung bei Microsoft 365 (13.11.2026)",
-      "url": "https://www.computerbase.de/news/apps/microsoft-365-grossstoerung-legt-outlook-teams-und-exchange-lahm.100315/"
-    }
-  ]
+  "ampel": "gelb",
+  "einschaetzung": "Die Abhängigkeit von wenigen großen Cloud- und SaaS-Anbietern ist bei den meisten KMU strukturell. Aktuell gibt es keine akute flächendeckende Störung, aber die Konzentration bleibt ein dauerhaftes Risiko, das bei Ausfällen sofort geschäftskritisch wird.",
+  "relevanz": "Fehlende oder ungetestete Offline- bzw. Alternativprozesse führen bei Störungen schnell zu Betriebsunterbrechungen."
 }

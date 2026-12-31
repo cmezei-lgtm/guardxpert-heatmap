@@ -1,31 +1,9 @@
 {
   "id": "standort",
-  "titel": "Gefahren am Standort durch Wetter und Infrastruktur",
+  "titel": "Standort- und Umgebungsrisiken (Wetter / Infrastruktur)",
   "ew": 0.3,
-  "aw": 0.55,
+  "aw": 0.45,
   "ampel": "gruen",
-  "einschaetzung": "Überregional ist die Lage zum Jahresbeginn unauffällig. Der Rhein führte Ende Dezember unauffällige Wasserstände, und die europäischen Stromnetzbetreiber sehen den Kontinent für den Winter gut gerüstet. Engpässe erwarten sie vor allem in schwach angebundenen Ländern wie Zypern, Malta oder Irland.\n\nFür den einzelnen Standort heißt das wenig. 2026 brachte in Deutschland bis zu 41,8 Grad Hitze, und langes Niedrigwasser bremste die Industrie. Und als im Januar 2026 nach einem Anschlag im Berliner Südwesten tagelang der Strom fehlte, fiel rasch auch der Mobilfunk aus. Viele Masten hatten nur Akkus für etwa eine halbe Stunde.",
-  "relevanz": "Die ruhige Phase ist die richtige, um deinen Standort anzuschauen. Kläre vor allem, wie ihr euch abstimmt, wenn Strom und Handynetz gleichzeitig ausfallen. Ein verabredeter Treffpunkt kostet nichts.",
-  "quellen": [
-    {
-      "titel": "ENTSO-E: Ausblick auf die Stromversorgung im Winter (13.11.2026)",
-      "url": "https://www.entsoe.eu/news/2026/11/13/entso-e-winter-outlook-2026-2027-europe-is-prepared-some-risks-remain-in-specific-areas/"
-    },
-    {
-      "titel": "Deutscher Wetterdienst: Das Wetter im Jahr 2026 (30.12.2026)",
-      "url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2026/20261230_deutschlandwetter_jahr2026_news.html"
-    },
-    {
-      "titel": "ifo: Konjunkturprognose (14.12.2026)",
-      "url": "https://www.ifo.de/pressemitteilung/2026-12-14/ifo-institut-senkt-prognose-hohe-energiepreise-bremsen-erholung"
-    },
-    {
-      "titel": "Rheinpegel am 31.12.2026 nach Daten der Wasserstraßenverwaltung",
-      "url": "https://wetterkoeln.com/rheinpegel/alle-pegel/"
-    },
-    {
-      "titel": "heise: Notstrom für Mobilfunkmasten (28.08.2026)",
-      "url": "https://www.heise.de/news/Ausfallsichere-Handynetze-Bundesregierung-lehnt-starre-Notstrom-Vorgaben-ab-11434156.html"
-    }
-  ]
+  "einschaetzung": "Aktuell keine überdurchschnittlich erhöhte Lage bei Starkregen, Hochwasser oder infrastrukturbedingten Einschränkungen, die flächendeckend für KMU relevant wäre. Regionale Unterschiede bleiben natürlich bestehen und sollten im Einzelfall geprüft werden.",
+  "relevanz": "Bei normaler Lage kein besonderer Handlungsdruck. Die grundsätzliche Prüfung der eigenen Standorte bleibt trotzdem sinnvoll."
 }
