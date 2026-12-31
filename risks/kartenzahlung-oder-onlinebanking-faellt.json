@@ -1,0 +1,23 @@
+{
+  "id": "kartenzahlung-oder-onlinebanking-faellt",
+  "titel": "Kartenzahlung oder Onlinebanking fällt aus",
+  "ew": 0.35,
+  "aw": 0.6,
+  "ampel": "gelb",
+  "einschaetzung": "Kurz vor Weihnachten konnten Kunden des Kartenanbieters Paycenter zeitweise weder bezahlen noch auf ihr Konto zugreifen. Angegriffen worden war nicht Paycenter selbst, sondern der Dienstleister, der die Kartenzahlungen abwickelt. Fast gleichzeitig stoppte der Dienstleister der Sparda-Bank Baden-Württemberg nach einem Angriff vorsorglich eine ihrer Karten. Andere Karten derselben Bank liefen weiter.\n\nDas Geld war nach Angaben der Anbieter nicht in Gefahr. Nur herankommen konnte man eben nicht. Die Schweiz bereitet für solche Störungen bereits vor, dass lebenswichtige Güter auch ohne Verbindung mit Karte bezahlt werden können. Breit eingeführt sein soll das bis Ende 2027.",
+  "relevanz": "Halte für den Notfall eine zweite Karte oder ein zweites Konto bei einem anderen Anbieter bereit, damit Löhne und dringende Rechnungen bezahlt werden können. Im Verkauf hilft ein Plan, wie du kassierst, wenn das Kartengerät streikt.",
+  "quellen": [
+    {
+      "titel": "BR24: Störung bei Paycenter (23.12.2026)",
+      "url": "https://www.br.de/nachrichten/wirtschaft/stoerung-bei-finanzdienstleister-paycenter-das-muessen-sie-wissen,VedDT8Z"
+    },
+    {
+      "titel": "Südwest Presse: Kartenausfall bei der Sparda-Bank (22.12.2026)",
+      "url": "https://www.swp.de/wirtschaft/sparda-bank-baden-wuerttemberg-cyberangriff-auf-sparda-bank-welche-massnahmen-sie-jetzt-empfiehlt-79888660.html"
+    },
+    {
+      "titel": "Bundesamt für wirtschaftliche Landesversorgung: Kartenzahlung ohne Verbindung (27.08.2026)",
+      "url": "https://www.bwl.admin.ch/de/branchenloesung-offline-kartenzahlungen"
+    }
+  ]
+}
