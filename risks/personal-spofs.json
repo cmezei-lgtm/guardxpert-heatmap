@@ -1,9 +1,15 @@
 {
   "id": "personal",
   "titel": "Wissen und Aufgaben hängen an einzelnen Personen",
-  "ew": 0.55,
+  "ew": 0.75,
   "aw": 0.68,
-  "ampel": "gelb",
-  "einschaetzung": "In vielen KMU hängt kritisches Wissen (Systeme, Kunden, Prozesse, Notfallabläufe) an einzelnen Personen. Krankheitswellen oder Kündigungen bleiben ein relevantes Kontinuitätsrisiko, auch wenn aktuell keine besondere Häufung zu beobachten ist.",
-  "relevanz": "Der Ausfall einer Schlüsselperson kann Prozesse länger unterbrechen als viele technische Störungen."
+  "ampel": "orange",
+  "einschaetzung": "In vielen kleineren Betrieben hängt entscheidendes Wissen an einer einzigen Person. Das fällt meist erst auf, wenn sie fehlt. Gerade ist das wahrscheinlicher als sonst: In Deutschland läuft seit der Woche ab dem 7. Dezember die Grippewelle, dazu kommt Corona. In der Woche vor Weihnachten erkrankten laut Robert Koch-Institut rund 8,4 Millionen Menschen in einer Woche neu an einem Atemwegsinfekt.\n\nDas ist viel, für die Jahreszeit aber nicht ungewöhnlich. Die Zahl der Arztbesuche stuft das Institut als moderat ein.",
+  "relevanz": "Leg für die nächsten Wochen fest, wer wen vertritt, und sorg dafür, dass die Vertretung an die nötigen Zugänge und Unterlagen kommt. Das dauert jetzt eine Stunde und im Krankheitsfall deutlich länger.",
+  "quellen": [
+    {
+      "titel": "Robert Koch-Institut: Wochenbericht zu Atemwegserkrankungen (23.12.2026)",
+      "url": "https://edoc.rki.de/items/57138b4c-58b6-4538-ab99-1e5d79713ad8"
+    }
+  ]
 }

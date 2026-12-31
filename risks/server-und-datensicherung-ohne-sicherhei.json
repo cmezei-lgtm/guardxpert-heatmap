@@ -1,0 +1,27 @@
+{
+  "id": "server-und-datensicherung-ohne-sicherhei",
+  "titel": "Server und Datensicherung ohne Sicherheitsupdates",
+  "ew": 0.62,
+  "aw": 0.78,
+  "ampel": "orange",
+  "einschaetzung": "Am 12. Januar 2027 endet die reguläre Unterstützung für Windows Server 2016. Danach gibt es wichtige Sicherheitsupdates nur noch in einem kostenpflichtigen Zusatzprogramm, das nicht für jede Lizenz offensteht. Ende Februar folgt Version 12 der Datensicherungssoftware Veeam, Ende März die Langzeitversion 2203 von Citrix für virtuelle Arbeitsplätze. Für PHP 8.2, eine Grundlage vieler Webseiten, endet die Pflege am 31. Dezember 2026.\n\nAm Stichtag passiert sichtbar gar nichts. Genau das macht es so bequem, ihn zu verpassen.",
+  "relevanz": "Frag nach, welche Versionen bei dir laufen, auch auf dem unscheinbaren Server für die Branchensoftware. Was sich nicht rechtzeitig ablösen lässt, gehört vom übrigen Netz getrennt. Eine veraltete Datensicherung ist besonders heikel, weil Angreifer gezielt nach ihr suchen.",
+  "quellen": [
+    {
+      "titel": "Microsoft: Supportende Windows Server 2016",
+      "url": "https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-windows-server-2016"
+    },
+    {
+      "titel": "endoflife.date: Veeam Backup & Replication",
+      "url": "https://endoflife.date/veeam-backup-and-replication"
+    },
+    {
+      "titel": "endoflife.date: Citrix Virtual Apps and Desktops",
+      "url": "https://endoflife.date/citrix-vad"
+    },
+    {
+      "titel": "endoflife.date: PHP",
+      "url": "https://endoflife.date/php"
+    }
+  ]
+}

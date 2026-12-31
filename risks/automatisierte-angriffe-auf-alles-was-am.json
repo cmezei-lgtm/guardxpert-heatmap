@@ -1,0 +1,31 @@
+{
+  "id": "automatisierte-angriffe-auf-alles-was-am",
+  "titel": "Automatisierte Angriffe auf alles, was am Internet hängt",
+  "ew": 0.8,
+  "aw": 0.82,
+  "ampel": "rot",
+  "einschaetzung": "Angreifer lassen inzwischen selbstständig arbeitende KI-Programme nach offenen Türen suchen. Das deutsche Bundesamt für Sicherheit in der Informationstechnik warnte im Dezember vor Angriffen auf Lücken in Microsoft-Webservern und im Mailserver Exchange. Das Schweizer Bundesamt für Cybersicherheit zählte alllleine im Dezember 149 gemeldete Angriffe auf kritische Infrastrukturen. Vor November waren es im Schnitt rund 40 im Monat. \n\nWie teuer schon die Abwehr sein kann, zeigt der US-Versicherer Allstate. Nach verdächtigen Aktivitäten nahm er im November Systeme vom Netz, Schadenmeldungen und Zahlungen stockten. Wie viel KI dort tatsächlich im Spiel war, ist offen.",
+  "relevanz": "Zwischen einer bekannt gewordenen Lücke und dem ersten Angriff bleibt kaum Zeit. Kläre mit deinem IT-Dienstleister, ob er dringende Updates binnen 24 Stunden einspielt, auch am Wochenende. Und schreib auf, wie du ein paar Tage weiterarbeitest, wenn du selbst den Stecker ziehen musst.",
+  "quellen": [
+    {
+      "titel": "BACS: Angriffslage vor den Feiertagen (24.12.2026)",
+      "url": "https://www.bacs.admin.ch/de/26-bedrohung-festtage-de"
+    },
+    {
+      "titel": "BACS: Aufruf an Unternehmen (16.12.2026)",
+      "url": "https://www.bacs.admin.ch/de/26-ki-agenten-2-de"
+    },
+    {
+      "titel": "BSI: Angriffe auf Microsoft-Webserver (21.12.2026)",
+      "url": "https://www.bsi.bund.de/SharedDocs/Cybersicherheitswarnungen/DE/2026/2026-315340-1032_bits.html"
+    },
+    {
+      "titel": "BSI: Lücke in Exchange (07.12.2026)",
+      "url": "https://www.bsi.bund.de/SharedDocs/Cybersicherheitswarnungen/DE/2026/2026-315204-1032_bits.html"
+    },
+    {
+      "titel": "AI Incident Database: Ausfall bei Allstate",
+      "url": "https://incidentdatabase.ai/cite/1921/"
+    }
+  ]
+}

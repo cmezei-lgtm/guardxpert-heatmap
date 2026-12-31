@@ -1,0 +1,27 @@
+{
+  "id": "teure-energie-und-duenne-gasreserven",
+  "titel": "Teure Energie und dünne Gasreserven",
+  "ew": 0.7,
+  "aw": 0.6,
+  "ampel": "orange",
+  "einschaetzung": "Die deutschen Gasspeicher waren Ende Dezember nur zu knapp 46 Prozent gefüllt, deutlich weniger als in früheren Jahren. Die Bundesnetzagentur sieht die Versorgung trotzdem als gesichert und hält eine Mangellage für unwahrscheinlich. Spürbar ist vor allem der Preis: Das ifo Institut rechnet für 2027 mit rund 10 Prozent höheren Energiekosten.\n\nDer Spielraum ist klein. Obwohl es im Nahostkrieg insgesamt ruhiger geworden ist, hat der Iran laut International Crisis Group seine Angriffe auf Öltanker in der Straße von Hormus verstärkt. Ein Newsletter auf der Seite des Vorsorgeexperten Herbert Saurugg weist darauf hin, dass leere Speicher im März einen teuren Nachkauf für den nächsten Winter bedeuten.",
+  "relevanz": "Prüf, wann deine Energieverträge auslaufen und ob du Mehrkosten an Kunden weitergeben darfst. Frag außerdem wichtige Lieferanten mit hohem Energiebedarf, wie lange sie liefern können, falls es doch eng wird.",
+  "quellen": [
+    {
+      "titel": "Bundesnetzagentur: Lage der Gasversorgung",
+      "url": "https://www.bundesnetzagentur.de/gasversorgung"
+    },
+    {
+      "titel": "ifo: Konjunkturprognose (14.12.2026)",
+      "url": "https://www.ifo.de/pressemitteilung/2026-12-14/ifo-institut-senkt-prognose-hohe-energiepreise-bremsen-erholung"
+    },
+    {
+      "titel": "International Crisis Group: Wochenüberblick (18.12.2026)",
+      "url": "https://www.crisisgroup.org/sco/global/our-radar"
+    },
+    {
+      "titel": "Herbert Saurugg: Newsletter der Gesellschaft für Krisenvorsorge (29.12.2026)",
+      "url": "https://www.saurugg.net/2026/blog/newsletter/gfkv-newsletter-26"
+    }
+  ]
+}

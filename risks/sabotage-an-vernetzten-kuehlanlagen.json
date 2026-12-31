@@ -1,0 +1,19 @@
+{
+  "id": "sabotage-an-vernetzten-kuehlanlagen",
+  "titel": "Sabotage an vernetzten Kühlanlagen",
+  "ew": 0.35,
+  "aw": 0.65,
+  "ampel": "gelb",
+  "einschaetzung": "Im Oktober und November haben Angreifer in mehreren europäischen Ländern die Steuerung von Kühlanlagen übernommen und die Temperatur hochgedreht. Getroffen hat es Supermärkte, Tankstellen, Metzgereien und in Frankreich sogar Blutdepots. Lebensmittel im Wert von mehreren Millionen Franken verdarben. Lösegeld wollte niemand, und auf sensible Daten hatten es die Täter auch nicht abgesehen. Es ging um den Schaden selbst.\n\nLaut Schweizer Bundesamt für Cybersicherheit reichten dafür einfache Kenntnisse. Wer die Manipulation früh bemerkte, kam glimpflich davon.",
+  "relevanz": "Das betrifft auch Apotheken, Praxen, Restaurants und Lager. Oft wartet ein externer Betrieb die Anlage und nicht deine IT. Frag dort nach, ob die Steuerung direkt aus dem Internet erreichbar ist, ob Updates eingespielt und Werkspasswörter geändert sind. Weil Angreifer auch die Alarme verstellen können, lohnt sich ein davon unabhängiger Temperaturwächter.",
+  "quellen": [
+    {
+      "titel": "BACS: Bericht zu Angriffen auf Kühlanlagen (10.12.2026)",
+      "url": "https://www.bacs.admin.ch/de/26-kuehlsysteme-de"
+    },
+    {
+      "titel": "BACS: Empfehlungen für Betreiber (10.11.2026)",
+      "url": "https://www.bacs.admin.ch/de/warnung-kuehlanlagen-de"
+    }
+  ]
+}
