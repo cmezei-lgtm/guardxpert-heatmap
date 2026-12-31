@@ -9,4 +9,4 @@ Monatlich aktualisierte Einschätzung aktueller Risiken für kleine und mittlere
 
 - `meta.json`: Ausgabemonat im Format `JJJJ-MM`
 - `risks/manifest.json`: Liste der angezeigten Dateien
-- `risks/*.json`: ein Risiko pro Datei mit `id`, `titel`, `ew` (Eintrittswahrscheinlichkeit 0–1), `aw` (Auswirkung 0–1), `ampel` (`gruen`, `gelb`, `orange`, `rot`), `einschaetzung`, `relevanz`
+- `risks/*.json`: ein Risiko pro Datei mit `id`, `titel`, `ew` (Eintrittswahrscheinlichkeit 0–1), `aw` (Auswirkung 0–1), `ampel` (`gruen`, `gelb`, `orange`, `rot`), `einschaetzung`, `relevanz`, optional `quellen` (Liste aus `titel` und `url`)
