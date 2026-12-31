@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BCM Risk-Heatmap | guardxpert</title>
+  <title>Risiko-Heatmap für den Mittelstand | guardXpert</title>
+  <meta name="description" content="Monatliche Einschätzung aktueller Risiken für kleine und mittlere Unternehmen in Deutschland, Österreich und der Schweiz.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
   <style>
@@ -15,32 +16,30 @@
     .matrix-title { font-size: 1.1rem; font-weight: 600; margin-bottom: 1rem; }
     .matrix {
       display: grid;
-      grid-template-columns: 40px 1fr 1fr;
-      grid-template-rows: 1fr 1fr 30px;
-      gap: 8px;
-      height: 420px;
-      position: relative;
+      grid-template-columns: 28px 1fr;
+      grid-template-rows: 1fr 26px;
+      gap: 6px;
+      height: 440px;
     }
-    .axis-y { grid-row: 1 / 3; grid-column: 1; writing-mode: vertical-rl; transform: rotate(180deg); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: #444; font-weight: 500; }
-    .axis-x { grid-row: 3; grid-column: 2 / 4; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: #444; font-weight: 500; }
+    .plot { grid-row: 1; grid-column: 2; position: relative; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 6px; }
+    .axis-y { grid-row: 1; grid-column: 1; writing-mode: vertical-rl; transform: rotate(180deg); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: #444; font-weight: 500; }
+    .axis-x { grid-row: 2; grid-column: 2; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: #444; font-weight: 500; }
     .quad { border-radius: 8px; position: relative; }
-    .q-low-low { grid-row: 2; grid-column: 2; background: #e8f5e9; }
-    .q-low-high { grid-row: 1; grid-column: 2; background: #fff8e1; }
-    .q-high-low { grid-row: 2; grid-column: 3; background: #fff3e0; }
-    .q-high-high { grid-row: 1; grid-column: 3; background: #ffebee; }
+    .q-low-low { background: #e8f5e9; }
+    .q-low-high { background: #fff8e1; }
+    .q-high-low { background: #fff3e0; }
+    .q-high-high { background: #ffebee; }
     .quad-label { position: absolute; top: 6px; left: 8px; font-size: 0.7rem; color: #666; font-weight: 500; pointer-events: none; }
     
     .risk-dot {
-      position: absolute;
-      width: 18px; height: 18px;
-      border-radius: 50%;
-      cursor: pointer;
-      border: 2px solid white;
-      box-shadow: 0 1px 4px rgba(0,0,0,0.25);
-      transition: transform 0.15s ease;
-      z-index: 2;
+      position: absolute; width: 28px; height: 28px; margin: -14px 0 0 -14px; padding: 0;
+      border-radius: 50%; cursor: pointer; border: 2px solid white; box-sizing: border-box;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.3); transition: transform 0.15s ease; z-index: 2;
+      font: 600 0.8rem system-ui, sans-serif; color: #fff;
     }
-    .risk-dot:hover { transform: scale(1.45); z-index: 3; }
+    .risk-dot.gelb { color: #3d2f00; }
+    .risk-dot.active { outline: 2px solid #222; z-index: 3; }
+    .risk-dot:hover { transform: scale(1.2); z-index: 3; }
     .risk-dot.orange { background: #f57c00; }
     .risk-dot.gelb { background: #fbc02d; }
     .risk-dot.gruen { background: #43a047; }
@@ -68,99 +67,116 @@
     footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; font-size: 0.85rem; color: #666; }
     
     @media (max-width: 700px) {
-      .matrix { height: 340px; }
-      .risk-dot { width: 16px; height: 16px; }
+      .matrix {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      grid-template-rows: 1fr 26px;
+      gap: 6px;
+      height: 440px;
     }
+    .plot { grid-row: 1; grid-column: 2; position: relative; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 6px; }
+      nav { font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; }
+    nav a, footer a { color: #444; }
+    nav strong { margin-right: auto; }
+    .txt { white-space: pre-line; }
   </style>
 </head>
 <body>
-  <h1>BCM Risk-Heatmap für KMU</h1>
-  <p class="meta">Stand: Dezember 2026 · Bewertung aus BCM-Sicht für typische kleine und mittlere Unternehmen im DACH-Raum.<br>
-  Eintrittswahrscheinlichkeit (horizontal) und Auswirkung (vertikal). Klick auf einen Punkt für Details.</p>
+  <nav><strong><a href="https://guardxpert.de/">guardXpert</a></strong><a href="https://standort.guardxpert.de/">Standortrisiken-Karte</a></nav>
+  <h1>Risiko-Heatmap für den Mittelstand</h1>
+  <p class="meta"><span id="stand"></span>Unsere Einschätzung, welche Risiken den Betrieb kleiner und mittlerer Unternehmen in Deutschland, Österreich und der Schweiz derzeit gefährden können.</p>
 
   <div class="matrix-wrapper">
-    <div class="matrix-title">Risiko-Matrix – aktueller Stand</div>
-    <div class="matrix" id="matrix">
+    <div class="matrix-title">Risiko-Matrix</div>
+    <div class="matrix">
       <div class="axis-y">Auswirkung →</div>
-      <div class="quad q-low-high"><span class="quad-label">Niedrige Wahrsch. / Hohe Auswirkung</span></div>
-      <div class="quad q-high-high"><span class="quad-label">Hohe Wahrsch. / Hohe Auswirkung</span></div>
-      <div class="quad q-low-low"><span class="quad-label">Niedrige Wahrsch. / Niedrige Auswirkung</span></div>
-      <div class="quad q-high-low"><span class="quad-label">Hohe Wahrsch. / Niedrige Auswirkung</span></div>
-      <div class="axis-x">← Eintrittswahrscheinlichkeit</div>
+      <div class="plot" id="matrix">
+        <div class="quad q-low-high"><span class="quad-label">Eher unwahrscheinlich, schwere Folgen</span></div>
+        <div class="quad q-high-high"><span class="quad-label">Eher wahrscheinlich, schwere Folgen</span></div>
+        <div class="quad q-low-low"><span class="quad-label">Eher unwahrscheinlich, leichte Folgen</span></div>
+        <div class="quad q-high-low"><span class="quad-label">Eher wahrscheinlich, leichte Folgen</span></div>
+      </div>
+      <div class="axis-x">Eintrittswahrscheinlichkeit →</div>
     </div>
-    <div class="detail-panel" id="detail">
-      <strong>Klicke auf einen Punkt</strong> in der Matrix, um die aktuelle Einschätzung und Relevanz für KMU zu sehen.
+    <div class="detail-panel" id="detail" aria-live="polite">
+      <strong>Klicke auf einen Punkt</strong>, um unsere Einschätzung zu sehen.
     </div>
   </div>
 
-  <h2 class="section">Detailansicht</h2>
+  <h2 class="section">Alle Risiken im Überblick</h2>
   <div id="list"></div>
 
   <footer>
-    <p>guardxpert · Reines BCM, keine Hype-Inhalte.<br>
-    Erweiterte Standort-Risikobeurteilungen und Vorlagen-Kits auf Anfrage.</p>
+    <p>Diese Übersicht ist eine allgemeine Einschätzung und ersetzt keine Prüfung deines eigenen Betriebs.<br>
+    Du willst wissen, was rund um deinen Standort passieren kann? Zur <a href="https://standort.guardxpert.de/">Standortrisiken-Karte</a>.</p>
+    <p><a href="https://guardxpert.de/">guardXpert</a> · <a href="https://guardxpert.de/impressum/">Impressum</a> · <a href="https://guardxpert.de/datenschutzerklaerung-2/">Datenschutz</a></p>
   </footer>
 
   <script>
+    const LEVELS = { gruen: 'Grün', gelb: 'Gelb', orange: 'Orange', rot: 'Rot' };
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&' + '#' + c.charCodeAt(0) + ';');
+    const clamp = v => Math.max(0, Math.min(1, Number(v) || 0));
+    const getJson = async url => {
+      const r = await fetch(url, { cache: 'no-cache' });
+      if (!r.ok) throw new Error(url);
+      return r.json();
+    };
+
+    getJson('meta.json').then(m => {
+      const [y, mo] = String(m.stand).split('-').map(Number);
+      if (!y || !mo) return;
+      const label = new Date(y, mo - 1, 1).toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
+      document.getElementById('stand').textContent = `Stand: ${label} · `;
+    }).catch(() => {});
+
+    function body(r, n, level) {
+      return `<h3>${n}. ${esc(r.titel)}</h3>
+        <p><span class="ampel ${level}">Ampel: ${LEVELS[level]}</span></p>
+        <p class="txt">${esc(r.einschaetzung)}</p>
+        ${r.relevanz ? `<p class="txt"><strong>Was das für Betriebe heißt:</strong> ${esc(r.relevanz)}</p>` : ''}`;
+    }
+
     async function loadRisks() {
+      const matrix = document.getElementById('matrix');
+      const list = document.getElementById('list');
+      const detail = document.getElementById('detail');
       try {
-        const manifestRes = await fetch('risks/manifest.json');
-        const files = await manifestRes.json();
-        
-        const risks = await Promise.all(
-          files.map(async file => {
-            const res = await fetch(`risks/${file}`);
-            return res.json();
-          })
-        );
+        const files = await getJson('risks/manifest.json');
+        const risks = (await Promise.all(files.map(f => getJson(`risks/${encodeURIComponent(f)}`).catch(() => null))))
+          .filter(r => r && r.titel && r.einschaetzung)
+          .sort((a, b) => clamp(b.ew) * clamp(b.aw) - clamp(a.ew) * clamp(a.aw));
+        if (!risks.length) { detail.textContent = 'Die nächste Ausgabe ist in Arbeit.'; return; }
 
-        const matrix = document.getElementById('matrix');
-        const list = document.getElementById('list');
-        const detail = document.getElementById('detail');
+        risks.forEach((r, i) => {
+          const n = i + 1;
+          const level = LEVELS[r.ampel] ? r.ampel : 'gelb';
+          const html = body(r, n, level);
 
-        risks.forEach(risk => {
-          // Position: ew 0-1 → left %, aw 0-1 → top % (inverted because higher impact = higher up)
-          const left = 8 + risk.ew * 78; // leave some margin
-          const top = 8 + (1 - risk.aw) * 70;
-
-          const dot = document.createElement('div');
-          dot.className = `risk-dot ${risk.ampel}`;
-          dot.style.left = left + '%';
-          dot.style.top = top + '%';
-          dot.title = risk.titel;
-          dot.dataset.id = risk.id;
-
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = `risk-dot ${level}`;
+          dot.textContent = n;
+          dot.title = r.titel;
+          dot.setAttribute('aria-label', r.titel);
+          dot.style.left = `clamp(14px, ${clamp(r.ew) * 100}%, calc(100% - 14px))`;
+          dot.style.top = `clamp(14px, ${(1 - clamp(r.aw)) * 100}%, calc(100% - 14px))`;
           dot.addEventListener('click', () => {
-            detail.innerHTML = `
-              <h3>${risk.titel}</h3>
-              <p><span class="ampel ${risk.ampel}">Ampel: ${risk.ampel.charAt(0).toUpperCase() + risk.ampel.slice(1)}</span></p>
-              <p>${risk.einschaetzung}</p>
-              <p><strong>Relevanz für KMU:</strong> ${risk.relevanz}</p>
-            `;
-            const el = document.getElementById('entry-' + risk.id);
-            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            matrix.querySelectorAll('.active').forEach(d => d.classList.remove('active'));
+            dot.classList.add('active');
+            detail.innerHTML = html;
           });
-
           matrix.appendChild(dot);
 
-          // List entry
           const entry = document.createElement('div');
           entry.className = 'entry';
-          entry.id = 'entry-' + risk.id;
-          entry.innerHTML = `
-            <h3>${risk.titel}</h3>
-            <p><span class="ampel ${risk.ampel}">Ampel: ${risk.ampel.charAt(0).toUpperCase() + risk.ampel.slice(1)}</span></p>
-            <p>${risk.einschaetzung}</p>
-            <p><strong>Relevanz für KMU:</strong> ${risk.relevanz}</p>
-          `;
+          entry.innerHTML = html;
           list.appendChild(entry);
         });
       } catch (err) {
         console.error(err);
-        document.getElementById('detail').innerHTML = '<strong>Fehler beim Laden der Risiken.</strong> Bitte später erneut versuchen.';
+        detail.innerHTML = '<strong>Die Risiken konnten nicht geladen werden.</strong> Bitte versuch es später noch einmal.';
       }
     }
-
     loadRisks();
   </script>
 </body>
