@@ -1,9 +1,23 @@
 {
   "id": "liefer",
-  "titel": "Lieferketten und Komponenten aus unsicheren Drittländern",
-  "ew": 0.72,
-  "aw": 0.80,
+  "titel": "Knappe Bauteile und abhängige Lieferketten",
+  "ew": 0.7,
+  "aw": 0.75,
   "ampel": "orange",
-  "einschaetzung": "Abhängigkeiten von einzelnen Herstellern oder Regionen bleiben hoch, insbesondere bei Elektronik, Spezialteilen und bestimmten Software-Komponenten. Störungen wirken sich bei KMU oft schneller und härter aus als bei Großunternehmen, weil Puffer und Alternativen fehlen.",
-  "relevanz": "Längere Wiederbeschaffungszeiten oder Qualitätsprobleme können direkt die eigene Lieferfähigkeit und damit vertragliche Verpflichtungen gefährden."
+  "einschaetzung": "In der deutschen Industrie insgesamt fehlte im November laut ifo Institut 14 Prozent der Unternehmen Material. Bei Herstellern von Elektronik war es fast jedes zweite, nach 41,5 Prozent im Oktober. Das ifo vermutet dahinter den weltweiten Ausbau von Rechenzentren, der Bauteile bindet. Besonders bei Leiterplatten hakt es. Auch weltweit melden Einkäufer laut S&P Global bei Elektroteilen und Halbleitern die größten Engpässe.\n\nEtwas Luft verschafft der Handelspakt zwischen den USA und China, der bis zum 10. Juli 2027 verlängert wurde. Er sichert auch Lieferungen kritischer Rohstoffe ab. Gelöst ist die Abhängigkeit damit nicht, nur vertagt.",
+  "relevanz": "Frag deine wichtigsten Lieferanten, welche Teile derzeit lange Lieferzeiten haben, auch wenn du selbst keine Elektronik herstellst. Eine fehlende Steuerung kann genauso gut deine neue Maschine aufhalten.",
+  "quellen": [
+    {
+      "titel": "ifo: Materialengpässe in der Elektroindustrie (02.12.2026)",
+      "url": "https://www.ifo.de/pressemitteilung/2026-12-02/materialengpaesse-der-elektroindustrie-verschaerfen-sich-weiter"
+    },
+    {
+      "titel": "S&P Global: Preise und Engpässe bei Vorprodukten (01.12.2026)",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/2b7bbc6b109141c19e1d1c316f24037b"
+    },
+    {
+      "titel": "Reuters: Handelspakt zwischen USA und China verlängert (23.12.2026)",
+      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+    }
+  ]
 }
